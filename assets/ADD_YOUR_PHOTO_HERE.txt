@@ -1,0 +1,1 @@
+Add your professional photo in this folder and name it profile.jpg. The website will display it in the hero section.
